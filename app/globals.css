@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: var(--font-pixelify), ui-monospace, monospace;
+}
+
+:root {
+  --bg-hero-grid: #F8FAF9;
+  --bg-section-emerald: #0D9488;
+  --bg-card-mint: #E6F7F5;
+  --accent-jade: #5EEAD4;
+  --pixel-outline-deep: #0B2524;
+  --ink-primary: #141416;
+  --ink-secondary: #5C5F66;
+  --ink-on-teal: #FFFFFF;
+}
+
+.bg-hero-grid {
+  background-color: #F8FAF9;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  shape-rendering: crispEdges;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Awsaccounting",
+  "description": "Aplikasi ERP Finance & Accounting berbahasa Indonesia dengan asisten jurnal AI, buku besar double-entry, invoice, custom kop laporan, serta export Excel dan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
